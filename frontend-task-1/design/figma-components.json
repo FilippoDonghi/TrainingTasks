@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "reference": {
+    "name": "Trainee Docs – Components",
+    "scope": "Light-mode design tokens, reusable components and their use in each assignment page. The app's dark mode is designed separately.",
+    "sources": {
+      "componentsScreenshot": "Screenshot 2026-11-30 at 14.48.55.png",
+      "pagesOverviewScreenshot": "Screenshot 2026-11-30 at 14.17.38.png, seven frames including both Products views",
+      "currentPagesOverviewScreenshot": "Screenshot 2026-11-30 at 16.56.06.png, five frames for the revised assignment",
+      "appPagesCssExport": "Trainee Docs – App Pages, Figma CSS (all layers), exported on 2026-12-01",
+      "appPagesInspect": "Trainee Docs – App Pages / Login, inspected in Figma and checked in Chrome at 1440 × 1024",
+      "buttonInspectScreenshot": "Screenshot 2026-11-30 at 14.49.50.png",
+      "headingInspectScreenshot": "Screenshot 2026-11-30 at 14.55.08.png",
+      "registerHeadingInspectScreenshot": "Screenshot 2026-11-30 at 17.08.09.png",
+      "registerCardInspectScreenshot": "Screenshot 2026-11-30 at 17.08.01.png"
+    },
+    "evidence": {
+      "inspect": "Value read from Figma Inspect. Applies to the example named in the record.",
+      "figmaCss": "Value read from the full Figma CSS export for the named workspace frame.",
+      "screenshotLabel": "Value read from the Components reference image. Verify in Inspect if exact fidelity matters.",
+      "screenshotSample": "sRGB pixel sample from the reference image. Color conversion and rasterization can affect the result.",
+      "screenshotAppearance": "Visible structure or behavior shown in the reference image. Exact numeric values are pending.",
+      "screenshotEstimate": "Approximate CSS dimensions inferred by scaling the overview. Use for layout planning, not 1:1 verification."
+    },
+    "use": "Use currentAssignment.verifiedDesktop and its CSS exports for the current workspace pages. Inspect values apply to the example named in the record.",
+    "status": "Components, Users and Todo have full desktop CSS exports. Login and Register use their existing Inspect references. Older page inventories record the previous design."
+  },
+  "currentAssignment": {
+    "workspacePages": ["Components", "Users", "Todo"],
+    "authPages": ["Login", "Register"],
+    "brand": "Trainee Docs",
+    "landingRoute": "/components",
+    "componentsPage": {
+      "evidence": "figmaCss",
+      "desktopRows": [["Button", "TextField", "Select"], ["SegmentedToggle", "StatusBadge", "UserCell"], ["Card", "StatCard", "NavItem"], ["DataTable", "Modal"], ["ChartCard"]],
+      "wideExamples": ["DataTable", "ChartCard"],
+      "desktopValuesRef": "#/currentAssignment/verifiedDesktop/components"
+    },
+    "verifiedDesktop": {
+      "evidence": "figmaCss",
+      "units": "Measurements are CSS pixels. Size arrays are width followed by height.",
+      "scope": "The exports describe the rendered desktop frames, including nested layers. Mobile layouts and interaction states outside these frames require separate references. Figma's CSS snippets are design references.",
+      "colors": {
+        "page": "#F9FAFB",
+        "surface": "#FFFFFF",
+        "border": "#F0F0F0",
+        "text": "#0D0D0D",
+        "mutedText": "#808080",
+        "primaryButton": "#C9F8C1",
+        "activeNavigation": "#EAF9E7",
+        "successBadge": { "background": "#E6F7E6", "text": "#2F9E44" },
+        "negotiationBadge": { "background": "#F0EBFE", "text": "#7C5CE0" },
+        "lostBadge": { "background": "#FDECEC", "text": "#E03131" }
+      },
+      "sharedLayout": {
+        "sidebar": {
+          "cssLine": 37,
+          "widthPx": 240,
+          "padding": "24px 16px",
+          "gapPx": 6,
+          "rightBorderPx": 1,
+          "brand": { "sizePx": [207, 48], "padding": "0 12px 24px", "font": "600 16px/24px Plus Jakarta Sans" },
+          "item": { "sizePx": [207, 44], "padding": "0 12px", "gapPx": 12, "radiusPx": 8, "iconSizePx": 18, "activeFont": "500 14px/20px Inter", "inactiveFont": "400 14px/20px Inter", "inactiveText": "#4D4D4D", "inactiveIcon": "#808080" }
+        },
+        "header": {
+          "cssLine": 413,
+          "sizePx": [1200, 72],
+          "paddingInlinePx": 32,
+          "gapPx": 8,
+          "profileSizePx": [181.88, 38],
+          "profileGapPx": 12,
+          "avatarSizePx": 36,
+          "avatarBackground": "#EAF9E7",
+          "initialsFont": "600 13px/13px Inter",
+          "initialsColor": "#2F9E44",
+          "nameFont": "500 14px/20px Inter",
+          "emailFont": "400 12px/18px Inter",
+          "chevronSizePx": 16
+        },
+        "main": { "cssLine": 640, "widthPx": 1200, "innerWidthPx": 1136, "paddingPx": 32, "sectionGapPx": 24, "headingFont": "600 24px/32px Plus Jakarta Sans" }
+      },
+      "components": {
+        "figma": "https://www.figma.com/design/mI5KPjf2dWr4LscDlLOveI/Trainee-Docs-%E2%80%93-App-Pages?node-id=2-2",
+        "css": "figma-exports/components.css",
+        "frameSizePx": [1440, 1361],
+        "bodyHeightPx": 1360.5,
+        "tiles": { "cssLine": 751, "columnWidthsPx": [362.66, 362.67, 362.66], "rowOffsetsPx": [0, 178, 324, 524, 806.5], "rowHeightsPx": [154, 122, 176, 258.5, 362], "gapPx": 24, "wideTileWidthPx": 749.33, "paddingPx": 24, "labelGapPx": 16, "radiusPx": 24, "borderPx": 1, "labelFont": "400 12px/18px Inter" },
+        "examples": {
+          "Button": { "cssLine": 826, "sizePx": [151, 40], "paddingInlinePx": 16, "gapPx": 8, "iconSizePx": 20, "radiusPx": 8, "font": "500 14px/20px Inter" },
+          "TextField": { "cssLine": 1015, "inputSizePx": [312.67, 44], "labelGapPx": 6, "paddingInlinePx": 12, "radiusPx": 8, "borderPx": 1 },
+          "Select": { "cssLine": 1143, "sizePx": [150, 36], "paddingInlinePx": 10, "gapPx": 4, "radiusPx": 8, "font": "500 13px/20px Inter" },
+          "SegmentedToggle": { "cssLine": 1336, "heightPx": 36, "paddingInlinePx": 16, "activeBackground": "#C9F8C1" },
+          "StatusBadge": { "cssLine": 1554, "sizePx": [103, 28], "paddingInlinePx": 12, "gapPx": 4, "font": "600 12px/16px Inter" },
+          "UserCell": { "cssLine": 1657, "heightPx": 38, "avatarSizePx": 36, "gapPx": 12 },
+          "Card": { "cssLine": 1899, "sizePx": [312.66, 92], "paddingPx": 24, "radiusPx": 24, "borderPx": 1, "background": "#F9FAFB" },
+          "StatCard": {
+            "cssLine": 2025,
+            "sizePx": [312.67, 90],
+            "paddingPx": 20,
+            "gapPx": 14,
+            "radiusPx": 24,
+            "iconCircle": { "sizePx": [44, 44], "background": "#C9F8C1", "iconSizePx": 18, "iconStrokePx": 1.5 },
+            "valueFont": "600 20px/28px Plus Jakarta Sans",
+            "labelFont": "400 14px/20px Inter",
+            "changeBadge": { "sizePx": [50, 22], "paddingInlinePx": 8, "background": "#E6F7E6", "text": "#2F9E44", "font": "600 12px/22px Inter" }
+          },
+          "NavItem": { "cssLine": 2336, "heightPx": 44, "background": "#EAF9E7", "styleRef": "#/currentAssignment/verifiedDesktop/sharedLayout/sidebar/item" },
+          "DataTable": { "cssLine": 2482, "sizePx": [699.33, 174.5], "columnWidthsPx": [401.41, 295.92], "radiusPx": 8, "headerHeightPx": 44, "rowHeightPx": 64, "cellPadding": "8px 24px", "headerFont": "400 13px/20px Inter" },
+          "Modal": { "cssLine": 3231, "launcherSizePx": [115, 40], "paddingInlinePx": 16, "radiusPx": 8, "border": "1px solid #E6E6E6" },
+          "ChartCard": { "cssLine": 3339, "sizePx": [699.33, 278], "paddingPx": 24, "gapPx": 20, "radiusPx": 24, "headingFont": "600 18px/26px Plus Jakarta Sans", "subtitleFont": "400 13px/20px Inter", "plotSizePx": [649.33, 160], "axisFont": "400 12px/15px Inter", "bar": "#DDD6FE", "activeBar": "#8B7CF6" }
+        }
+      },
+      "users": {
+        "figma": "https://www.figma.com/design/mI5KPjf2dWr4LscDlLOveI/Trainee-Docs-%E2%80%93-App-Pages?node-id=3-2",
+        "css": "figma-exports/users.css",
+        "frameSizePx": [1440, 1000],
+        "headingRowSizePx": [1136, 40],
+        "addUserButton": { "cssLine": 719, "sizePx": [159, 40], "paddingInlinePx": 16, "gapPx": 8, "iconSizePx": 20, "radiusPx": 8, "font": "500 14px/20px Inter" },
+        "card": { "cssLine": 805, "sizePx": [1136, 476.5], "paddingPx": 24, "contentGapPx": 16, "radiusPx": 24, "borderPx": 1 },
+        "search": { "cssLine": 874, "sizePx": [320, 44], "padding": "0 12px 0 40px", "iconSizePx": 14, "radiusPx": 8, "borderPx": 1, "placeholderFont": "400 14px/17px Inter" },
+        "table": {
+          "cssLine": 960,
+          "sizePx": [1086, 366.5],
+          "innerSizePx": [1084, 364.5],
+          "columns": ["User", "Project Name", "Project Revenue", "Status", ""],
+          "columnWidthsPx": [310.56, 229.55, 208.8, 216.44, 118.66],
+          "radiusPx": 8,
+          "headerHeightPx": 44,
+          "headerBackground": "#F9FAFB",
+          "rowHeightPx": 64,
+          "cellPadding": "8px 24px",
+          "divider": "1px solid #F0F0F0",
+          "actionSizePx": [36, 36],
+          "actionRadiusPx": 4,
+          "actionIconSizePx": 16
+        }
+      },
+      "todo": {
+        "figma": "https://www.figma.com/design/mI5KPjf2dWr4LscDlLOveI/Trainee-Docs-%E2%80%93-App-Pages?node-id=1-2",
+        "css": "figma-exports/todo.css",
+        "svg": "figma-exports/todo.svg",
+        "frameSizePx": [1440, 1000],
+        "card": { "cssLine": 738, "sizePx": [1136, 239], "paddingPx": 24, "radiusPx": 24, "borderPx": 1 },
+        "cardContent": { "cssLine": 762, "sizePx": [1086, 189], "paddingBlockPx": 32, "gapPx": 8, "align": "center" },
+        "iconCircle": { "cssLine": 782, "sizePx": [56, 56], "background": "#EAF9E7", "iconSizePx": 24, "iconStrokePx": 2, "iconColor": "#0D0D0D" },
+        "cardHeading": { "cssLine": 888, "text": "Freestyle on the integration task", "font": "600 16px/24px Plus Jakarta Sans", "color": "#0D0D0D" },
+        "cardSubtitle": { "cssLine": 910, "font": "400 14px/21px Inter", "color": "#808080" }
+      }
+    }
+  },
+  "tokens": {
+    "colors": {
+      "bg.page": { "value": "#F9FAFB", "evidence": "inspect", "chakra": "app.canvas" },
+      "bg.surface": { "value": "#FFFFFF", "evidence": "inspect", "chakra": "app.surface" },
+      "border.default": { "value": "#F0F0F0", "evidence": "inspect", "chakra": "app.border" },
+      "fg.default": { "value": "#0D0D0D", "evidence": "inspect", "chakra": "app.text" },
+      "fg.muted": { "value": "#808080", "evidence": "inspect", "chakra": "app.muted" },
+      "accent.solid": { "value": "#C9F8C1", "evidence": "inspect", "chakra": "app.action", "note": "Use the Inspect hex. The screenshot renders near #C8F8C1." },
+      "accent.subtle": { "value": "#EAF9E7", "evidence": "figmaCss", "chakra": "app.activeNav" },
+      "border.focus": { "value": "#8FD786", "evidence": "screenshotSample", "chakra": "app.focus" },
+      "status.green.bg": { "value": "#E6F7E6", "evidence": "figmaCss", "chakra": "app.successBg" },
+      "status.purple.bg": { "value": "#F0EBFE", "evidence": "figmaCss" },
+      "status.red.bg": { "value": "#FDECEC", "evidence": "figmaCss" },
+      "status.gray.bg": { "value": "#F1F1F3", "evidence": "screenshotSample" },
+      "chart.1": { "value": "#8B7CF6", "evidence": "figmaCss", "chakra": "chart-purple" },
+      "chart.2": { "value": "#6CCB5F", "evidence": "screenshotSample", "chakra": "chart-green" },
+      "chart.muted": { "value": "#DDD6FE", "evidence": "figmaCss", "chakra": "chart-muted" },
+      "bg.image": { "value": "#EDE9FE", "evidence": "screenshotSample", "usage": "Image placeholder" },
+      "bg.backdrop": { "compositedOverWhite": "#6E6E6E", "evidence": "screenshotSample", "inspectNeeded": "Original fill and opacity, not the composited color" }
+    },
+    "radiiPx": {
+      "card": { "value": 24, "evidence": "inspect", "chakra": "authCard" },
+      "image": { "value": 20, "evidence": "screenshotLabel" },
+      "control": { "value": 8, "evidence": "inspect", "chakra": "authControl" }
+    },
+    "spacingPx": {
+      "sm": { "value": 8, "evidence": "screenshotLabel" },
+      "md": { "value": 16, "evidence": "screenshotLabel" },
+      "lg": { "value": 24, "evidence": "screenshotLabel" },
+      "xl": { "value": 32, "evidence": "screenshotLabel" }
+    },
+    "typography": {
+      "headingPage": { "family": "Plus Jakarta Sans", "weight": 600, "sizePx": 24, "lineHeightPx": 32, "letterSpacingPx": 0, "evidence": "inspect", "example": "Login heading", "chakra": "authHeading" },
+      "headingStat": { "family": "Plus Jakarta Sans", "weight": 600, "sizePx": 20, "lineHeightPx": 28, "example": "€500.000", "evidence": "figmaCss" },
+      "headingCard": { "family": "Plus Jakarta Sans", "example": "Product title goes here", "evidence": "screenshotAppearance", "inspectNeeded": "Weight, font size and line height" },
+      "bodyMedium": { "family": "Inter", "weight": 500, "sizePx": 14, "lineHeightPx": 20, "letterSpacingPx": 0, "evidence": "inspect", "example": "Login button and footer prompt", "chakraLineHeight": "authLabel" },
+      "bodyRegular": { "family": "Inter", "weight": 400, "sizePx": 14, "lineHeightPx": 21, "letterSpacingPx": 0, "evidence": "inspect", "example": "Login subtitle", "chakraLineHeight": "authBody" },
+      "caption": { "family": "Inter", "weight": 400, "sizePx": 12, "lineHeightPx": 16, "evidence": "screenshotLabel" }
+    }
+  },
+  "components": {
+    "Button": {
+      "props": ["variant", "size", "disabled", "onClick", "children"],
+      "variants": ["primary", "secondary", "dark"],
+      "sizes": ["md", "sm"],
+      "states": ["default", "hover", "disabled"],
+      "fills": {
+        "primary": { "default": "accent.solid", "hover": { "value": "#B3F0A8", "evidence": "screenshotSample" }, "disabledComposite": { "value": "#E8FCE6", "evidence": "screenshotSample" } },
+        "secondary": { "default": "bg.surface", "hover": { "value": "#F5F5F5", "evidence": "screenshotSample" }, "outline": "border.default" },
+        "dark": { "default": "fg.default", "hover": { "value": "#2B2B2B", "evidence": "screenshotSample" }, "disabledComposite": { "value": "#9E9E9E", "evidence": "screenshotSample" } }
+      },
+      "loginPrimary": { "evidence": "inspect", "widthPx": 544, "heightPx": 40, "minWidthPx": 40, "radiusPx": 8, "borderWidthPx": 1, "borderColor": "transparent", "paddingInlinePx": 16, "gapPx": 8, "textStyle": "bodyMedium", "textColor": "fg.default", "fill": "accent.solid" },
+      "examples": ["Add Revenue", "View Details", "List View", "Cancel", "Source"],
+      "inspectNeeded": ["Component widths and heights for md and sm", "Variant text colors, borders and disabled opacity", "Exact hover fills"]
+    },
+    "TextField": {
+      "props": ["type", "label?", "placeholder", "value", "onChange", "error?"],
+      "types": ["text", "password", "search"],
+      "states": ["default", "focus", "error"],
+      "appearance": ["Optional label above input", "Green focus border", "Red error border and message below input", "Eye toggle in password input", "Leading search icon in search input"],
+      "loginInput": { "evidence": "inspect", "widthPx": 544, "heightPx": 44, "minWidthPx": 40, "radiusPx": 8, "borderWidthPx": 1, "borderColor": "border.default", "fill": "bg.surface", "paddingLeftPx": 12, "paddingRightPx": 12, "passwordPaddingRightPx": 40, "placeholderColor": "fg.muted", "placeholderFont": { "family": "Inter", "weight": 400, "sizePx": 14, "lineHeight": "100%", "letterSpacingPx": 0 } },
+      "passwordToggle": { "evidence": "inspect", "widthPx": 32, "heightPx": 32, "radiusPx": 4, "gapPx": 4, "borderWidthPx": 1, "borderColor": "transparent", "iconSizePx": 16, "iconStrokePx": 1.33333, "iconColor": "fg.muted" },
+      "inspectNeeded": ["Search icon size and input padding", "Focus and error stroke widths", "Exact error text color, font and spacing"]
+    },
+    "Select": {
+      "props": ["options", "value", "onChange"],
+      "states": ["closed", "open"],
+      "exampleOptions": ["This Week", "This Month", "This Year"],
+      "appearance": ["Outlined trigger with chevron", "White menu under trigger", "Check mark on selected option"],
+      "inspectNeeded": ["Trigger and option heights", "Menu width, radius, padding, offset and shadow", "Text and icon sizes and colors"]
+    },
+    "SegmentedToggle": {
+      "props": ["options: string[]", "value", "onChange"],
+      "exampleOptions": ["Grid View", "List View"],
+      "appearance": ["Active option uses accent.solid", "Inactive option uses bg.surface"],
+      "inspectNeeded": ["Segment dimensions, radius, spacing and typography", "Hover and focus states"]
+    },
+    "StatusBadge": {
+      "props": ["label", "tone"],
+      "examples": [
+        { "tone": "green", "label": "Closed - Won", "fill": "status.green.bg" },
+        { "tone": "purple", "label": "In Negotiation", "fill": "status.purple.bg" },
+        { "tone": "red", "label": "Closed - Lost", "fill": "status.red.bg" },
+        { "tone": "gray", "label": "Removed", "fill": "status.gray.bg" }
+      ],
+      "appearance": ["Pill shape", "Tinted fill and matching tone for the label"],
+      "inspectNeeded": ["Exact foreground hex for each tone", "Pill height and padding", "Typography"]
+    },
+    "UserCell": {
+      "props": ["avatarUrl", "name", "email"],
+      "appearance": ["Circular avatar, with initials shown in examples", "Name above muted email", "Avatar and text aligned horizontally"],
+      "inspectNeeded": ["Avatar diameter and gap", "Name and email type styles", "Initials colors"]
+    },
+    "Card": {
+      "props": ["children"],
+      "appearance": ["Surface fill", "Subtle border", "Rounded corners"],
+      "loginExample": { "evidence": "inspect", "widthPx": 610, "heightPx": 371, "maxWidthPx": 610, "paddingPx": 32, "radiusPx": 24, "borderWidthPx": 1, "borderColor": "border.default", "fill": "bg.surface", "shadow": "0 0 1px rgba(24, 24, 27, 0.30), 0 4px 8px rgba(24, 24, 27, 0.10)" },
+      "registerExample": { "evidence": "inspect", "widthPx": 610, "heightHugPx": 551, "maxWidthPx": 610, "paddingPx": 32, "radiusPx": 24, "borderWidthPx": 1, "borderColor": "border.default", "fill": "bg.surface", "shadowRef": "#/components/Card/loginExample/shadow" },
+      "inspectNeeded": ["Generic Card padding, border and shadow", "Which Dashboard cards use different radii or elevation"]
+    },
+    "ProductCard": {
+      "props": ["imageUrl", "title", "link", "status?", "onViewDetails"],
+      "appearance": ["Top image or colored placeholder", "Status badge over image", "Title above muted link", "Primary small View Details and dark small Source actions"],
+      "inspectNeeded": ["Card and image dimensions", "Aspect ratio, internal padding and gap", "Status inset and image radius"]
+    },
+    "StatCard": {
+      "props": ["icon", "label", "value", "change?"],
+      "appearance": ["Rounded surface with border", "Circular accent icon", "Value beside optional change pill", "Muted label below value"],
+      "examples": ["Yearly Earnings · €500.000", "Closed Offers · 52"],
+      "inspectNeeded": ["Card height, padding, radius and gap", "Icon and badge dimensions", "Value and label type styles"]
+    },
+    "NavItem": {
+      "props": ["icon", "label", "to", "active"],
+      "examples": ["Dashboard", "Products", "Users", "Admins"],
+      "appearance": ["Icon before label", "Active item highlighted with accent.subtle", "Inactive items use muted text"],
+      "inspectNeeded": ["Item dimensions, padding, icon size and gap", "Radius and exact states"]
+    },
+    "Modal": {
+      "props": ["open", "onClose", "title", "children", "footer?"],
+      "appearance": ["Centered surface above dark backdrop", "Title and close button in header", "Muted explanatory copy", "Right-aligned secondary Cancel and dark Delete"],
+      "closeMethodsShown": ["Close button", "Escape", "Click on backdrop"],
+      "inspectNeeded": ["Width, radius, padding and shadow", "Exact backdrop fill and opacity", "Footer gaps and close button size"]
+    },
+    "DataTable": {
+      "props": ["columns: string[]", "rows: ReactNode[][]"],
+      "exampleColumns": ["User", "Project Name", "Project Revenue", "Status", "Actions"],
+      "appearance": ["Quiet header surface", "Horizontal row dividers", "UserCell and StatusBadge embedded in cells", "Trailing overflow menu"],
+      "inspectNeeded": ["Row and header heights", "Padding and column sizing", "Header fill, borders, radius and typography"]
+    },
+    "ChartCard": {
+      "props": ["title", "subtitle?", "action?", "children"],
+      "example": { "title": "User Overview", "action": "Select · This Week", "chart": "Recharts bar chart", "activeBar": "chart.1", "otherBars": "chart.muted" },
+      "appearance": ["Title and muted subtitle above the plot", "Select on the right", "Dark tooltip", "Rounded tops on bars"],
+      "inspectNeeded": ["Card and plot dimensions and padding", "Axis, grid, bar radius and tooltip styling", "Header layout and type styles"]
+    }
+  },
+  "verifiedLoginLayout": {
+    "evidence": "inspect",
+    "referenceViewportPx": [1440, 1024],
+    "pagePaddingPx": 16,
+    "cardContentWidthPx": 544,
+    "headingTextBoxPx": [111, 32],
+    "headingToSubtitlePx": 8,
+    "subtitleToFormPx": 32,
+    "fieldGapPx": 16,
+    "passwordToButtonPx": 24,
+    "buttonToFooterPx": 24,
+    "footerHeightPx": 20,
+    "signupLink": { "fontFamily": "Inter", "weight": 600, "sizePx": 14, "lineHeightPx": 20, "letterSpacingPx": 0, "color": "#0D0D0D", "decoration": "underline" }
+  },
+  "sharedWorkspaceLayout": {
+    "evidence": "screenshotAppearance",
+    "usedBy": ["dashboard", "productsGrid", "productsList", "users", "admins"],
+    "sidebar": { "brand": "Intern Docs", "component": "NavItem", "items": ["Dashboard", "Products", "Users", "Admins"], "surface": "bg.surface" },
+    "header": { "surface": "bg.surface", "accountExample": "Jane Cooper", "controls": ["Avatar", "Name and email", "Chevron for account menu"] },
+    "content": { "surface": "bg.page", "titleStyle": "headingPage", "titlePlacement": "Left of the page actions" },
+    "approximateDesktopPx": { "evidence": "screenshotEstimate", "sidebarWidth": 240, "headerHeight": 72, "contentPadding": 24, "sectionGap": 24 },
+    "inspectNeeded": ["Header and sidebar dimensions and divider styles", "Active and inactive NavItem dimensions and exact colors", "Avatar size, account spacing and chevron", "Main frame width, padding and vertical gaps per page"]
+  },
+  "pages": {
+    "login": {
+      "route": "/login",
+      "evidence": "inspect",
+      "layoutRef": "#/verifiedLoginLayout",
+      "elements": [
+        { "component": "Card", "valueRef": "#/components/Card/loginExample" },
+        { "component": "TextField", "label": "Email", "valueRef": "#/components/TextField/loginInput" },
+        { "component": "TextField", "label": "Password", "valueRef": "#/components/TextField/loginInput", "accessoryRef": "#/components/TextField/passwordToggle" },
+        { "component": "Button", "label": "Login", "valueRef": "#/components/Button/loginPrimary" }
+      ],
+      "title": "Welcome",
+      "subtitle": "Great to see you! Please enter your account details.",
+      "footer": { "prompt": "Don't have an account?", "link": "Sign Up", "destination": "/register" },
+      "inspectNeeded": ["Error and focus states in the component examples"]
+    },
+    "register": {
+      "route": "/register",
+      "evidence": "screenshotAppearance",
+      "title": "Sign up!",
+      "titleTypography": { "evidence": "inspect", "styleRef": "#/tokens/typography/headingPage", "textBoxHugPx": [94, 32], "align": "center", "color": "fg.default" },
+      "subtitle": "Register to our service to be able to invite clients!",
+      "elements": [
+        { "component": "Card", "placement": "Centered", "valueRef": "#/components/Card/registerExample" },
+        { "component": "TextField", "labelsInOrder": ["Full Name", "Email", "Password", "Phone Number", "Date Of Birth"], "layout": "One column" },
+        { "component": "Button", "label": "Register", "variant": "primary", "placement": "Full width below fields" }
+      ],
+      "footer": { "prompt": "Already have an account?", "link": "Log In", "destination": "/login" },
+      "implementationReference": "The app shares the confirmed card shadow and heading style with Login. Register has its own content height.",
+      "inspectNeeded": ["Field and button dimensions and spacing", "Password and date affordances", "Footer typography and alignment"]
+    },
+    "dashboard": {
+      "route": "/dashboard",
+      "evidence": "screenshotAppearance",
+      "workspaceLayoutRef": "#/sharedWorkspaceLayout",
+      "title": "Dashboard",
+      "elements": [
+        { "component": "Button", "label": "Add Revenue", "variant": "primary", "icon": "Plus", "placement": "Top right" },
+        { "component": "Card", "label": "Ready to get started?", "placement": "Top left", "contents": ["Illustration", "Heading", "Muted description"] },
+        { "component": "StatCard", "labels": ["Yearly Earnings", "Revenue", "Closed Offers", "Total Affiliates"], "placement": "Two by two, top right" },
+        { "component": "ChartCard", "label": "User Overview", "chartType": "Bar", "selectDefault": "This Week", "seriesTokens": ["chart.1", "chart.muted"], "footerStats": ["Earnings", "Closed Offers"] },
+        { "component": "ChartCard", "label": "Revenue Overview", "chartType": "Line", "selectDefault": "This Year", "series": { "Earnings": "chart.1", "Revenue": "chart.2" } },
+        { "component": "Card", "labels": ["Top 5 Users", "Top 5 Fake Sellers", "Top Admin"], "placement": "Three columns below charts", "contents": ["Avatar or icon", "Name and secondary label", "View all", "View Details in Top Admin"] }
+      ],
+      "approximateDesktopPx": { "evidence": "screenshotEstimate", "bannerHeight": 176, "metricCardHeight": 80, "metricGridGap": 16, "chartCardHeight": 400 },
+      "inspectNeeded": ["Actual grid tracks, row heights and gaps", "Banner asset and crop", "StatCard dimensions and value typography", "Chart panel and plot geometry, axes, legend and tooltip", "Ranking rows, actions and avatar sizes"]
+    },
+    "productsGrid": {
+      "route": "/products",
+      "evidence": "screenshotAppearance",
+      "workspaceLayoutRef": "#/sharedWorkspaceLayout",
+      "title": "Products",
+      "elements": [
+        { "component": "SegmentedToggle", "options": ["Grid View", "List View"], "active": "Grid View", "placement": "Top right" },
+        { "component": "ProductCard", "columnsShown": 4, "rowsShown": 2, "imageAspectRatio": "Visually near square", "statusPlacement": "Top left of image", "statusExamples": ["Removed", "Reminder Sent"], "textOrder": ["Title", "Muted link"], "actionsLeftToRight": [{ "label": "View Details", "variant": "primary" }, { "label": "Source", "variant": "dark" }] }
+      ],
+      "inspectNeeded": ["Responsive grid breakpoints and desktop gap", "Card width, height, padding, border and radius", "Image size, radius, fit and badge offset", "Badge colors and action button sizes"]
+    },
+    "productsList": {
+      "route": "/products",
+      "evidence": "screenshotAppearance",
+      "workspaceLayoutRef": "#/sharedWorkspaceLayout",
+      "title": "Products",
+      "elements": [
+        { "component": "SegmentedToggle", "options": ["Grid View", "List View"], "active": "List View", "placement": "Top right" },
+        { "component": "Card", "layout": "One horizontal row per product", "contentsLeftToRight": ["Thumbnail", "Title and muted link", "StatusBadge", "Source", "View Details"], "actionsLeftToRight": [{ "label": "Source", "variant": "dark" }, { "label": "View Details", "variant": "primary" }] },
+        { "component": "StatusBadge", "examples": [{ "label": "Removed", "observedTone": "Red" }, { "label": "Reminder Sent", "observedTone": "Orange" }], "note": "The list treatment differs visually from the overlay badge in Grid View. Check instance colors in Inspect." }
+      ],
+      "inspectNeeded": ["Row dimensions, padding and gap", "Thumbnail size, radius and crop", "Text group and badge placement", "Exact list badge colors and action button dimensions"]
+    },
+    "users": {
+      "route": "/users",
+      "evidence": "screenshotAppearance",
+      "workspaceLayoutRef": "#/sharedWorkspaceLayout",
+      "title": "Users",
+      "elements": [
+        { "component": "Button", "label": "Add New User", "variant": "primary", "icon": "Plus", "placement": "Top right" },
+        { "component": "TextField", "type": "search", "placeholder": "Search by name or email", "placement": "Above table, left" },
+        { "component": "DataTable", "columns": ["User", "Project Name", "Project Revenue", "Status", "Overflow actions"], "rowCountShown": 5, "identityComponent": "UserCell", "statusComponent": "StatusBadge", "statusExamples": ["In Negotiation", "Closed - Won", "Closed - Lost"] }
+      ],
+      "inspectNeeded": ["Search and add button dimensions", "Outer card padding, radius and shadow", "Table column widths, header and row heights", "Cell padding, divider colors, badge dimensions and overflow button"]
+    },
+    "admins": {
+      "route": "/admins",
+      "evidence": "screenshotAppearance",
+      "workspaceLayoutRef": "#/sharedWorkspaceLayout",
+      "title": "Admins",
+      "elements": [
+        { "component": "Button", "label": "Add New Admin", "variant": "primary", "icon": "Plus", "placement": "Top right" },
+        { "component": "TextField", "type": "search", "placeholder": "Search by name or email", "placement": "Above table, left" },
+        { "component": "DataTable", "columns": ["Admin", "Total Earnings", "Total Projects", "Status", "Type", "Overflow actions"], "rowCountShown": 5, "identityComponent": "UserCell", "statusComponent": "StatusBadge", "statusExamples": ["Active", "Disabled"], "typeExamples": ["Remote", "In Person"] }
+      ],
+      "inspectNeeded": ["Search and add button dimensions", "Outer card padding, radius and shadow", "Column widths, numeric alignment and row heights", "Exact Status and Type tones, badge sizes and overflow button"]
+    }
+  }
+}
