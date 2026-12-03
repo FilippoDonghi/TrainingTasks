@@ -5,6 +5,20 @@ const config: ThemeConfig = {
   useSystemColorMode: false,
 }
 
+const appButton = {
+  minW: 'authButton',
+  boxSizing: 'border-box',
+  border: '1px solid transparent',
+  borderRadius: 'authControl',
+  fontFamily: 'body',
+  fontSize: 'sm',
+  fontWeight: 'medium',
+  lineHeight: 'authLabel',
+  px: '4',
+  py: '0',
+  gap: '2',
+}
+
 const theme = extendTheme({
   config,
   fonts: {
@@ -22,6 +36,14 @@ const theme = extendTheme({
       color: 'app.text',
     },
   },
+  layerStyles: {
+    card: {
+      bg: 'app.surface',
+      border: '1px solid',
+      borderColor: 'app.border',
+      borderRadius: 'authCard',
+    },
+  },
   lineHeights: {
     authBody: '21px',
     authLabel: '20px',
@@ -35,6 +57,7 @@ const theme = extendTheme({
     authForm: '544px',
     authControl: '44px',
     authButton: '40px',
+    searchField: '320px',
   },
   radii: {
     authCard: '24px',
@@ -59,6 +82,7 @@ const theme = extendTheme({
       'app.activeNav': { default: '#eaf9e7', _dark: 'green.900' },
       'app.inactiveNav': { default: '#4d4d4d', _dark: 'gray.300' },
       'app.controlBorder': { default: '#e6e6e6', _dark: 'gray.600' },
+      'app.rowAction': { default: '#27272a', _dark: 'gray.300' },
       'app.successBg': { default: '#e6f7e6', _dark: 'green.900' },
       'app.success': { default: '#2f9e44', _dark: 'green.200' },
       'app.negotiationBg': { default: '#f0ebfe', _dark: 'purple.900' },
@@ -98,22 +122,24 @@ const theme = extendTheme({
     },
     Button: {
       variants: {
-        authPrimary: {
-          h: 'authButton',
-          minW: 'authButton',
-          boxSizing: 'border-box',
-          border: '1px solid transparent',
-          borderRadius: 'authControl',
+        primary: {
+          ...appButton,
           bg: 'app.action',
           color: 'app.actionText',
-          fontFamily: 'body',
-          fontSize: 'sm',
-          fontWeight: 'medium',
-          lineHeight: 'authLabel',
-          px: '4',
-          py: '0',
-          gap: '2',
           _hover: { bg: 'app.actionHover' },
+        },
+        secondary: {
+          ...appButton,
+          bg: 'app.surface',
+          color: 'app.text',
+          borderColor: 'app.controlBorder',
+          _hover: { bg: 'app.canvas' },
+        },
+        dark: {
+          ...appButton,
+          bg: 'app.text',
+          color: 'app.surface',
+          _hover: { opacity: 0.8 },
         },
       },
     },

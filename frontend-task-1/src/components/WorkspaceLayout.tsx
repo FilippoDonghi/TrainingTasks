@@ -3,7 +3,9 @@ import { ChevronDown, LayoutGrid, ListTodo, LogOut, Menu as MenuIcon, Users } fr
 import { Link as RouterLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/useAuth'
 import ThemeToggle from './ThemeToggle'
-import { NavItem, UserCell } from './WorkspaceUi'
+import { demoProfile } from '../data/users'
+import { NavItem } from './NavItem'
+import { UserCell } from './UserCell'
 
 const pages = [
   { label: 'Components', path: '/components', Icon: LayoutGrid },
@@ -26,8 +28,9 @@ function WorkspaceLayout() {
       <Stack as="aside" display={{ base: 'none', md: 'flex' }} spacing="6px" bg="app.surface" borderRight="1px solid" borderColor="app.border" px="4" py="6">
         <Text m="0" px="3" pb="6" fontFamily="heading" fontSize="md" lineHeight="6" fontWeight="semibold">Trainee Docs</Text>
         <Stack as="nav" aria-label="Main navigation" spacing="6px">
-          {pages.map(({ label, path, Icon, iconStroke }) => (
-            <NavItem key={label} label={label} to={path} icon={Icon} iconStroke={iconStroke} active={path === pathname} />
+          {pages.map(({ label, path, Icon, iconStroke = 1.22727 }) => (
+            <NavItem key={label} label={label} to={path} active={path === pathname}
+              icon={<Icon size={18} strokeWidth={iconStroke} absoluteStrokeWidth />} />
           ))}
         </Stack>
       </Stack>
@@ -49,7 +52,7 @@ function WorkspaceLayout() {
           <Menu>
             <MenuButton as={Button} variant="ghost" bg="transparent" border="0" p="0" h="auto" minW="0" aria-label="Account menu">
               <Flex as="span" align="center" gap="2" textAlign="left">
-                <UserCell name="Jane Cooper" email="janecooper@gmail.com" compact />
+                <UserCell {...demoProfile} compact />
                 <Box as={ChevronDown} boxSize="16px" strokeWidth={1.5} absoluteStrokeWidth size={16} color="app.muted" aria-hidden="true" />
               </Flex>
             </MenuButton>

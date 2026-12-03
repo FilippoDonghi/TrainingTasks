@@ -1,5 +1,6 @@
 import { Box, Flex } from '@chakra-ui/react'
 import { Outlet } from 'react-router-dom'
+import { Card } from './Card'
 import ThemeToggle from './ThemeToggle'
 
 function AuthLayout() {
@@ -18,19 +19,15 @@ function AuthLayout() {
       <Box position="absolute" top="4" right="pageGutter">
         <ThemeToggle />
       </Box>
-      <Box
+      <Card
         w="full"
         maxW="authCard"
         boxSizing="border-box"
-        border="1px solid"
-        borderColor="app.border"
-        borderRadius="authCard"
-        bg="app.surface"
         boxShadow="authCard"
         p={{ base: '5', sm: '8' }}
       >
         <Outlet />
-      </Box>
+      </Card>
     </Flex>
   )
 }

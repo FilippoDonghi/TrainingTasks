@@ -1,7 +1,7 @@
-import { Button, FormControl, FormErrorMessage, FormLabel, Input, InputGroup, Link, Stack, Text, chakra } from '@chakra-ui/react'
-import type { InputProps } from '@chakra-ui/react'
+import { Link, Stack, Text, chakra } from '@chakra-ui/react'
 import type { ReactNode, SubmitEventHandler } from 'react'
 import { Link as RouterLink } from 'react-router-dom'
+import { AppButton } from './AppButton'
 
 type AuthFormProps = {
   title: string
@@ -23,7 +23,7 @@ export function AuthForm({ title, description, submitLabel, footer, linkLabel, l
       </Stack>
       <chakra.form display="flex" flexDirection="column" w="full" maxW="authForm" alignSelf="center" gap="4" onSubmit={onSubmit} noValidate>
         {children}
-        <Button type="submit" variant="authPrimary" w="full" mt="2">{submitLabel}</Button>
+        <AppButton type="submit" w="full" mt="2">{submitLabel}</AppButton>
       </chakra.form>
       <Text display="flex" justifyContent="center" flexWrap="wrap" columnGap="0.75px" ps="3px" fontSize="sm" lineHeight="authLabel" fontWeight="medium" m="0">
         {footer}
@@ -32,20 +32,5 @@ export function AuthForm({ title, description, submitLabel, footer, linkLabel, l
         </Link>
       </Text>
     </Stack>
-  )
-}
-
-type AuthFieldProps = InputProps & { name: string; label: string; error?: string; accessory?: ReactNode }
-
-export function AuthField({ name, label, error, accessory, ...props }: AuthFieldProps) {
-  return (
-    <FormControl id={name} isRequired isInvalid={!!error}>
-      <FormLabel srOnly>{label}</FormLabel>
-      <InputGroup>
-        <Input name={name} placeholder={label} variant="auth" {...props} />
-        {accessory}
-      </InputGroup>
-      <FormErrorMessage color="app.danger">{error}</FormErrorMessage>
-    </FormControl>
   )
 }
